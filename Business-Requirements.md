@@ -1,0 +1,3 @@
+1. Use should be able to see the list of vehicles on a left-hand side and should be able to select one of them from their tracking perspective
+2. Upon selecting one of the vehicles, Mapbox should be able to show a vehicle icon or a marker on a map with the current location
+3. After every 10 sec this marker needs to be able to move based on updated GPS location on the map for the selected vehicle. Marker or vehicle icon should be moved smoothly on a map to a new GPS location
